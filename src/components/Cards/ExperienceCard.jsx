@@ -28,7 +28,7 @@ const Span = styled.span`
 overflow: hidden;
 display: -webkit-box;
 max-width: 100%;
--webkit-line-clamp: 4;
+-webkit-line-clamp: 6;
 -webkit-box-orient: vertical;
 text-overflow: ellipsis;
 `
@@ -157,8 +157,13 @@ const ExperienceCard = ({ experience }) => {
             </Top>
             <Description>
                 {experience?.desc &&
-                    <Span>{experience?.desc}</Span>
-
+                    <Span>
+                        {Array.isArray(experience.desc)
+                            ? experience.desc.map((point, index) => (
+                                <React.Fragment key={index}>• {point}<br /></React.Fragment>
+                            ))
+                            : experience.desc}
+                    </Span>
                 }
                 {experience?.skills &&
                     <>
@@ -167,7 +172,7 @@ const ExperienceCard = ({ experience }) => {
                             <b>Skills:</b>
                             <ItemWrapper>
                                 {experience?.skills?.map((skill, index) => (
-                                    <Skill>• {skill}</Skill>
+                                    <Skill key={index}>• {skill}</Skill>
                                 ))}
                             </ItemWrapper>
                         </Skills>

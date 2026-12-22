@@ -1,22 +1,53 @@
 export const Bio = {
   name: "Ritik Panchal",
-  roles: [
-    "Software Developer",
-    "Backend Developer",
-    "Fullstack Developer",
-    "Programmer",
-  ],
+  roles: ["Software Engineer", "Backend Engineer", "Full Stack Developer"],
   description:
-    "I am a motivated and flexible person who loves to take on new challenges. I enjoy learning and work hard to achieve great results. With a positive attitude and a desire to grow, I am ready to make a difference and do amazing things.",
+    "I'm a software engineer at Zomato (Nugget AI), where I build the backend for AI voice calls with Go, Node.js and AWS. I scaled our AI voice dialer from 150 to 1,000+ concurrent calls and lead its telephony integrations. Before that, I built GenAI-powered Helpdesk Insights at Leena AI.",
   github: "https://github.com/Ritikpcl",
   resume:
-    "https://drive.google.com/file/d/1GedVKmYC7Qy_PywhRPxx2O4GZ_efRdVx/view?usp=drivesdk",
+    "https://drive.google.com/file/d/1Nju8BNC-zzK9u3IhSBcEGAaLzwUXLjdp/view?usp=drivesdk",
   linkedin: "https://www.linkedin.com/in/ritik-panchal-9444b0240/",
+  leetcode: "https://leetcode.com/ritik_pcl/",
+  codeforces: "https://codeforces.com/profile/ritik_pcl",
   insta: "https://www.instagram.com/ritik_pcl/",
   facebook: "https://www.facebook.com/ritikpcl",
 };
 
 export const skills = [
+  {
+    title: "Languages",
+    skills: [
+      {
+        name: "C/C++",
+        image: "https://isocpp.org/assets/images/cpp_logo.png",
+      },
+      {
+        name: "JavaScript",
+        image:
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/800px-JavaScript-logo.png",
+      },
+      {
+        name: "TypeScript",
+        image:
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Typescript.svg/64px-Typescript.svg.png",
+      },
+      {
+        name: "Go",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg",
+      },
+      {
+        name: "Python",
+        image:
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/121px-Python-logo-notext.svg.png",
+      },
+      {
+        name: "SQL",
+        image:
+          "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729488653/png-transparent-database-icon-database-free-blue-background-blue-angle-world-thumbnail_paozql.png",
+      },
+    ],
+  },
   {
     title: "Backend",
     skills: [
@@ -25,8 +56,18 @@ export const skills = [
         image: "https://nodejs.org/static/images/logo.svg",
       },
       {
+        name: "Express Js",
+        image:
+          "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729488087/png-transparent-mean-solution-stack-express-js-node-js-javascript-github-text-trademark-logo-thumbnail_qdacfu.png",
+      },
+      {
         name: "Nest Js",
         image: "https://docs.nestjs.com/assets/logo-small-gradient.svg",
+      },
+      {
+        name: "gRPC",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/grpc/grpc-original.svg",
       },
       {
         name: "MongoDB",
@@ -34,12 +75,24 @@ export const skills = [
           "https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg",
       },
       {
-        name: "Express Js",
-        image: "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729488087/png-transparent-mean-solution-stack-express-js-node-js-javascript-github-text-trademark-logo-thumbnail_qdacfu.png"
+        name: "Elasticsearch",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg",
       },
       {
-        name: "Firebase",
-        image: "https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg",
+        name: "MySQL",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg",
+      },
+      {
+        name: "AWS SQS",
+        image:
+          "https://icon.icepanel.io/AWS/svg/App-Integration/Simple-Queue-Service.svg",
+      },
+      {
+        name: "Kafka",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg",
       },
       {
         name: "RabbitMQ",
@@ -47,9 +100,8 @@ export const skills = [
           "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729488366/png-transparent-rabbitmq-advanced-message-queuing-protocol-message-broker-message-queue-computer-servers-advanced-message-queuing-protocol-angle-text-rectangle_e6ntj3.png",
       },
       {
-        name: "MySQL",
-        image:
-          "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg",
+        name: "Firebase",
+        image: "https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg",
       },
     ],
   },
@@ -77,48 +129,12 @@ export const skills = [
       },
       {
         name: "Tailwind CSS",
-        image:
-          "https://icon.icepanel.io/Technology/svg/Tailwind-CSS.svg",
-      },
-      {
-        name: "Bootstrap",
-        image:
-          "https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png",
+        image: "https://icon.icepanel.io/Technology/svg/Tailwind-CSS.svg",
       },
       {
         name: "Material UI",
         image:
           "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729488466/png-transparent-material-ui-logo-thumbnail_uxfof1.png",
-      }
-    ],
-  },
-  {
-    title: "Languages",
-    skills: [
-      {
-        name: "C++",
-        image:
-          "https://isocpp.org/assets/images/cpp_logo.png",
-      },
-      {
-        name: "JavaScript",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/800px-JavaScript-logo.png",
-      },
-      {
-        name: "TypeScript",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Typescript.svg/64px-Typescript.svg.png",
-      },
-      {
-        name: "Python",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/121px-Python-logo-notext.svg.png",
-      },
-      {
-        name: "SQL",
-        image:
-          "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729488653/png-transparent-database-icon-database-free-blue-background-blue-angle-world-thumbnail_paozql.png",
       },
     ],
   },
@@ -158,8 +174,28 @@ export const skills = [
     ],
   },
   {
-    title: "Others",
+    title: "Cloud & Tools",
     skills: [
+      {
+        name: "AWS",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg",
+      },
+      {
+        name: "Docker",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg",
+      },
+      {
+        name: "Grafana",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg",
+      },
+      {
+        name: "Datadog",
+        image:
+          "https://raw.githubusercontent.com/devicons/devicon/master/icons/datadog/datadog-original.svg",
+      },
       {
         name: "Git",
         image:
@@ -171,34 +207,14 @@ export const skills = [
           "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729488788/25231_ndspdu.png",
       },
       {
-        name: "Docker",
-        image:
-          "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg",
-      },
-      {
-        name: "Netlify",
-        image:
-          "https://seeklogo.com/images/N/netlify-logo-BD8F8A77E2-seeklogo.com.png",
-      },
-      {
-        name: "VS Code",
-        image:
-          "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png?20210804221519",
-      },
-      {
         name: "Postman",
         image:
           "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729488945/postman_hifini.png",
       },
       {
-        name: "Vercel",
+        name: "VS Code",
         image:
-          "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729489091/download_kmwrug.png",
-      },
-      {
-        name: "Studio 3t",
-        image:
-          "https://studio3t.com/wp-content/themes/s3t-2020/images/logo-pos.svg",
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png?20210804221519",
       },
     ],
   },
@@ -207,35 +223,49 @@ export const skills = [
 export const experiences = [
   {
     id: 0,
-    img: "https://leena.ai/images/newsRoom/mediaKit/Logo4.webp",
-    role: "SDE 1",
-    company: "Leena AI",
-    date: "July 2024 - Present",
-    desc: " Building the HelpDesk Insights project, using GenAI and NLP APIs to cluster tickets and automate solutions, effectively reducing ticket frequency.",
+    img: "https://cdn.simpleicons.org/zomato",
+    role: "Software Development Engineer",
+    company: "Zomato (Nugget AI)",
+    date: "Nov 2025 - Present",
+    desc: [
+      "Built a real-time event timeline for AI voice calls using an event-driven pipeline (AWS SQS, MQTT, MongoDB, gRPC), making LLM tool calls easier to observe and debug.",
+      "Scaled the AI voice dialer from 150 to 1,000+ concurrent AI calls through query optimization, fewer network hops, caching and Go concurrency.",
+      "Migrated the RAG pipeline from OpenSearch to Elasticsearch, improving retrieval for LLM-powered applications.",
+      "Lead the AI voice dialer team and its integrations with 10+ telephony providers, including Plivo, Exotel, Tata-Tele and Vobiz.",
+      "Designed a prompt-sanitization layer that detects and masks PII before any LLM call.",
+      "Built a hyperlink-to-entity mapping layer that prevents hallucinated links and keeps responses deterministic.",
+    ],
     skills: [
-      "Nest Js",
-      "TypeScript",
+      "Go",
+      "Node Js",
+      "gRPC",
+      "AWS SQS",
+      "MQTT",
       "MongoDB",
-      "Docker",
-      "AWS",
-    ]
+      "Elasticsearch",
+    ],
   },
   {
     id: 1,
     img: "https://leena.ai/images/newsRoom/mediaKit/Logo4.webp",
-    role: "SDE 1 - Intern",
+    role: "SDE I - Backend",
     company: "Leena AI",
-    date: "Jan 2024 - June 2024",
-    desc: "Contributed to the transition of the core product, the case management system, to microservices using TypeScript, Node.js, and MongoDB for improved scalability, flexibility, and maintainability and wrote test cases for the microservices using the Jest library",
+    date: "Jan 2024 - Oct 2025",
+    desc: [
+      "Built the Helpdesk Insights platform with Generative AI and NLP APIs to cluster support tickets and automate resolutions, cutting ticket volume by 70% and resolution time by 30%.",
+      "Optimized bulk ticket ingestion from the Case Management System with streaming and RabbitMQ, improving throughput by 85%.",
+      "Helped migrate the Case Management System to microservices and wrote Jest test suites with 95%+ coverage.",
+    ],
     skills: [
-      "Node Js",
-      "Express Js",
+      "Nest Js",
       "TypeScript",
+      "Node Js",
       "MongoDB",
+      "RabbitMQ",
       "Jest",
       "Docker",
       "AWS",
-    ]
+    ],
   },
   {
     id: 2,
@@ -252,7 +282,7 @@ export const experiences = [
       "Redux",
       "JavaScript",
     ],
-  }
+  },
 ];
 
 export const education = [
@@ -262,7 +292,7 @@ export const education = [
     school: "Delhi Technological University",
     date: "Oct 2020 - June 2024",
     grade: "8.59 CGPA",
-    desc: "I am currently pursuing a Bachelor's degree in Software Engineering at Delhi Technological University. I have taken courses in Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Computer Networks, among others.",
+    desc: "I completed my Bachelor's degree in Software Engineering at Delhi Technological University, with coursework in Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems and Computer Networks.",
     degree: "Bachelor of Technology - Software Engineering",
   },
   {
@@ -282,16 +312,16 @@ export const education = [
     grade: "10 CGPA",
     desc: "I completed my Class 10 education at Shri Daulat Ram Public Sr. Sec. School, where I studied a comprehensive curriculum that included subjects such as Mathematics, Science, Social Science, English, and Hindi.",
     degree: "CBSE - X",
-  }
+  },
 ];
 
 export const projects = [
   {
     id: 0,
-    title: "Connectify",
-    date: "Jan 2023 - Mar 2023",
+    title: "Connectify 2.0",
+    date: "Oct 2023",
     description:
-      "It is a unique social media platform that uses OpenAI API to give users the ability to express their ideas and thoughts in a more creative way through text to image AI functionality. Credentials to login: #Email: test@gmail.com, #Password: Test@123",
+      "An AI-powered social media platform built on the MERN stack. It uses the OpenAI API so users can turn their ideas into images with text-to-image generation. Demo login: test@gmail.com / Test@123",
     image:
       "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729494631/connectuify_gaa6jo.png",
     tags: [
@@ -301,7 +331,7 @@ export const projects = [
       "Express Js",
       "MongoDB",
       "Cloudinary",
-      "Open AI"
+      "OpenAI",
     ],
     category: "web app",
     github: "https://github.com/Ritikpcl/Connectify-2.0",
@@ -313,23 +343,17 @@ export const projects = [
         linkedin: "https://www.linkedin.com/in/ritik-panchal-9444b0240/",
         github: "https://github.com/Ritikpcl",
       },
-    ]
+    ],
   },
   {
     id: 1,
     title: "Waste Tracker",
-    date: "Aug 2022 - Nov 2022",
+    date: "Feb 2023",
     description:
-      "Created a user-friendly website facilitating efficient waste tracking for volunteers in their local area. Incorporated a selection of 7 distinct map styles, including street, satellite, and dark options",
+      "A map-based waste tracking system for local volunteers, built on the MERN stack with Mapbox. It offers 7 map styles, including street, satellite and dark, to make reported waste easy to find.",
     image:
       "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729495444/wasteTracker_ccvvnf.png",
-    tags: [
-      "React Js",
-      "Node Js",
-      "Express Js",
-      "MongoDB",
-      "Mapbox",
-    ],
+    tags: ["React Js", "Node Js", "Express Js", "MongoDB", "Mapbox"],
     category: "web app",
     github: "https://github.com/Xaier310/wasteTracker",
     webapp: "https://wastetracker.netlify.app",
@@ -356,13 +380,7 @@ export const projects = [
       "Built a real-time group chat app including features for text messaging, image sharing and emojis. Implemented AI chatbot to improve communication through sentence rephrasing",
     image:
       "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729496929/chatify_dgci0d.png",
-    tags: [
-      "React Js",
-      "Firebase",
-      "Node Js",
-      "Express Js",
-      "Tailwind CSS",
-    ],
+    tags: ["React Js", "Firebase", "Node Js", "Express Js", "Tailwind CSS"],
     category: "web app",
     github: "https://github.com/Ritikpcl/Chatify",
     webapp: "https://ritik-chatify.vercel.app/",
@@ -373,14 +391,26 @@ export const projects = [
         linkedin: "https://www.linkedin.com/in/ritik-panchal-9444b0240/",
         github: "https://github.com/Ritikpcl",
       },
-    ]
-  }
-];
-
-export const TimeLineData = [
-  { year: 2017, text: "Started my journey" },
-  { year: 2018, text: "Worked as a freelance developer" },
-  { year: 2019, text: "Founded JavaScript Mastery" },
-  { year: 2020, text: "Shared my projects with the world" },
-  { year: 2021, text: "Started my own platform" },
+    ],
+  },
+  {
+    id: 3,
+    title: "Suvidha NGO Admin Dashboard",
+    date: "May 2023 - June 2023",
+    description:
+      "An admin dashboard for the Suvidha Foundation NGO that generates internship offer letters as PDFs, stores them, and emails them to interns in one click. Built during my internship there.",
+    image:
+      "https://opengraph.githubassets.com/1/Ritikpcl/Suvidha-NGO-Admin-Dashboard",
+    tags: ["React Js", "Vite", "Node Js", "Express Js", "MongoDB", "Auth0"],
+    category: "web app",
+    github: "https://github.com/Ritikpcl/Suvidha-NGO-Admin-Dashboard",
+    member: [
+      {
+        name: "Ritik Panchal",
+        img: "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729495565/17294518140016_zibnzc.jpg",
+        linkedin: "https://www.linkedin.com/in/ritik-panchal-9444b0240/",
+        github: "https://github.com/Ritikpcl",
+      },
+    ],
+  },
 ];

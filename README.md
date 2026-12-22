@@ -2,6 +2,8 @@
 
 My personal portfolio website: a single-page React app that showcases my skills, work experience, projects and education, with a working contact form.
 
+**Live site:** [ritikpcl-portfolio.netlify.app](https://ritikpcl-portfolio.netlify.app)
+
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![Material UI](https://img.shields.io/badge/MUI-5-007FFF?logo=mui&logoColor=white)
 ![styled-components](https://img.shields.io/badge/styled--components-5-DB7093?logo=styledcomponents&logoColor=white)
