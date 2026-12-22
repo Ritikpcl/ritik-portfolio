@@ -275,7 +275,7 @@ export const education = [
     degree: "CBSE - XII",
   },
   {
-    id: 1,
+    id: 2,
     img: "https://res.cloudinary.com/dhfofv8gz/image/upload/v1729492695/logo-removebg-preview_oly7bf.png",
     school: "Shri Daulat Ram Public Sr. Sec. School, Delhi",
     date: "Apr 2017 - Apr 2018",
@@ -300,7 +300,7 @@ export const projects = [
       "Node Js",
       "Express Js",
       "MongoDB",
-      "Cloundinary",
+      "Cloudinary",
       "Open AI"
     ],
     category: "web app",
