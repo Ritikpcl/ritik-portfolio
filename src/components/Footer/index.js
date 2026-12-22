@@ -3,6 +3,7 @@ import FacebookIcon from '@mui/icons-material/Facebook';
 import GitHub from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import InstagramIcon from '@mui/icons-material/Instagram';
+import { SiLeetcode, SiCodeforces } from 'react-icons/si';
 import { Bio } from '../../data/constants';
 
 const FooterContainer = styled.div`
@@ -100,10 +101,12 @@ function Footer() {
           <SocialMediaIcon href={Bio.facebook} target="display"><FacebookIcon /></SocialMediaIcon>
           <SocialMediaIcon href={Bio.github} target="display"><GitHub /></SocialMediaIcon>
           <SocialMediaIcon href={Bio.linkedin} target="display"><LinkedInIcon /></SocialMediaIcon>
+          <SocialMediaIcon href={Bio.leetcode} target="display" aria-label="LeetCode"><SiLeetcode /></SocialMediaIcon>
+          <SocialMediaIcon href={Bio.codeforces} target="display" aria-label="Codeforces"><SiCodeforces /></SocialMediaIcon>
           <SocialMediaIcon href={Bio.insta} target="display"><InstagramIcon /></SocialMediaIcon>
         </SocialMediaIcons>
         <Copyright>
-          &copy; 2023 Ritik Panchal. All rights reserved.
+          &copy; {new Date().getFullYear()} Ritik Panchal. All rights reserved.
         </Copyright>
 
       </FooterWrapper>
@@ -111,4 +114,4 @@ function Footer() {
   );
 }
 
-export default Footer;
+export default Footer;
